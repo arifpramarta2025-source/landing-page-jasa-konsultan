@@ -1,4 +1,4 @@
-// Tab layanan (Konsultasi, Workshop, Privat) beserta tautan pemilihnya.
+// Tab layanan (Konsultasi, Workshop, Mentoring) beserta tautan pemilihnya.
 (() => {
   const featureSection = document.querySelector("#layanan");
   if (!featureSection) return;

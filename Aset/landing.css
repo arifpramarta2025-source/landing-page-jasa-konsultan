@@ -1,5 +1,5 @@
 /* =====================================================================
-   landing.css — gaya utama landing page konsultan statistika
+   landing.css — gaya utama landing page jasa konsultan
    =====================================================================
 
    Breakpoint (hanya dua tampilan):
@@ -2519,7 +2519,7 @@ html.js-fade-ready .scroll-fade-delay-4 {
 }
 
 /* Catatan harga berada di dalam grid agar pada layar kecil dapat
-   mengalir tepat setelah kartu ulasan privat yang diacunya. Di layar besar
+   mengalir tepat setelah kartu ulasan mentoring yang diacunya. Di layar besar
    penempatan eksplisit ini mempertahankan susunan semula: dua kartu
    sebaris, catatan pada baris di bawahnya selebar penuh. */
 .pricing-card {
@@ -4358,7 +4358,7 @@ html.js-fade-ready .scroll-fade-delay-4 {
   }
 
   /* Satu kolom: lepaskan penempatan baris/kolom agar urutan mengikuti
-     sumber, yaitu kartu ulasan privat - catatan harga - kartu paket. */
+     sumber, yaitu kartu ulasan mentoring - catatan harga - kartu paket. */
   .pricing-card,
   .pricing-scope,
   .pricing-note {
@@ -4773,7 +4773,7 @@ html.js-fade-ready .scroll-fade-delay-4 {
   }
 }
 
-/* Konsultasi dan workshop berpasangan; privat mendapat baris sendiri. */
+/* Konsultasi dan workshop berpasangan; mentoring mendapat baris sendiri. */
 .pricing-intro {
   max-width: 680px;
   margin: 16px 0 0;
@@ -5153,17 +5153,6 @@ a.testimonial-card-source:hover {
 .feature-key-points li::before {
   left: 0;
 }
-/* Grafik hero: residual. */
-.regression-residuals line {
-  stroke: #35798a;
-  stroke-width: 1.2;
-  stroke-dasharray: 3 3;
-  opacity: 0.9;
-  vector-effect: non-scaling-stroke;
-}
-.regression-inline figcaption {
-  font-variant-numeric: tabular-nums;
-}
 /* Baris kredensial di layar pertama (di bawah widget foto). */
 .hero-proof {
   display: flex;
@@ -5465,9 +5454,6 @@ a.testimonial-card-source:hover {
   .hero > .hero-copy {
     order: 3;
   }
-  .hero .regression-inline {
-    display: none;
-  }
   .hero > .hero-visual > .hero-proof,
   .hero .hero-proof {
     order: 4;
@@ -5584,7 +5570,7 @@ h1#hero-title {
   }
 }
 
-/* HP: sembunyikan catatan tarif privat  */
+/* HP: sembunyikan catatan tarif mentoring  */
 @media (max-width: 960px) {
   .pricing-grid--services > .pricing-note,
   .pricing-note {
@@ -5697,9 +5683,6 @@ h1#hero-title {
     align-items: end;
     row-gap: 0;
     padding-bottom: 0;
-  }
-  body.hero-desk .hero .regression-inline {
-    display: none;
   }
   body.hero-desk .hero > .hero-copy {
     align-self: center;

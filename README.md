@@ -1,8 +1,8 @@
-# Template Landing Page Jasa Konsultan Statistika
+# Template Landing Page Jasa Konsultan
 
-Template landing page satu halaman untuk konsultan statistika, analis data, atau pengajar yang menawarkan jasa konsultasi, workshop, serta privat dan mentoring. Berbahasa Indonesia, tanpa framework, tanpa pelacak, dan bisa dibuka langsung tanpa proses build.
+Template landing page satu halaman untuk konsultan perorangan di bidang apa pun yang menawarkan konsultasi, workshop, dan mentoring. Berbahasa Indonesia, tanpa framework, tanpa pelacak, dan bisa dibuka langsung tanpa proses build.
 
-Semua isi di sini adalah **contoh** ("Nama Anda", "Logo Klien", angka "N+"). Ganti dengan data Anda sendiri.
+Semua isi di sini adalah **contoh** ("Nama Anda", "Bidang Anda", "Logo Klien", angka "N+"). Ganti dengan data Anda sendiri.
 
 ## Isi halaman
 
@@ -18,12 +18,29 @@ Semua isi di sini adalah **contoh** ("Nama Anda", "Logo Klien", angka "N+"). Gan
 ## Mulai cepat
 
 ```bash
-git clone https://github.com/arifpramarta2025-source/landing-page-konsultan-statistika
-cd landing-page-konsultan-statistika
+git clone https://github.com/arifpramarta2025-source/landing-page-jasa-konsultan
+cd landing-page-jasa-konsultan
 python3 -m http.server 8000     # lalu buka http://localhost:8000
 ```
 
 Membuka `index.html` langsung dari folder juga bisa, tetapi sebagian fitur (formulir, font) lebih baik dicoba lewat server lokal. Di server lokal, formulir sengaja tidak mengirim email dan hanya menyiapkan draf.
+
+## Menyesuaikan dengan bidang Anda
+
+Mulai dari tiga hal ini, karena paling menentukan apakah calon klien merasa halaman ini untuk mereka:
+
+1. Ganti "Bidang Anda" di `index.html` dengan bidang yang spesifik. "Konsultan pajak UMKM" lebih kuat daripada "konsultan bisnis".
+2. Ganti nama ketiga layanan. Nama di daftar "Jenis layanan" harus sama persis dengan `data-select-service` pada tombol di `index.html` dan `LAYANAN_SAH` di `apps-script/Code.gs`.
+3. Ganti angka di `case-studies` dengan ukuran yang lazim di bidang Anda.
+
+| Bidang | Konsultasi | Workshop | Mentoring | Contoh ukuran hasil |
+|---|---|---|---|---|
+| Pajak & keuangan | Penataan pembukuan dan pajak | Pelatihan pajak untuk UMKM | Pendampingan pemilik usaha | Jumlah usaha yang didampingi |
+| SDM | Struktur organisasi dan penilaian kinerja | Pelatihan atasan baru | Pendampingan karier | Jumlah karyawan yang tercakup |
+| Statistika & data | Analisis data dan survei | Pelatihan Excel dan analisis data | Privat statistika | Jumlah responden atau catatan data |
+| Pemasaran | Strategi merek dan kanal | Pelatihan konten | Pendampingan pemilik merek | Perubahan jumlah prospek |
+
+Bila Anda hanya punya dua layanan, hapus tab, panel, kartu harga, dan pilihan formulir layanan yang tidak dipakai.
 
 ## Yang perlu Anda ganti
 
@@ -31,16 +48,16 @@ Cari komentar `GANTI` di `index.html`. Daftar lengkapnya:
 
 | Apa | Di mana |
 |---|---|
-| Nama, peran, judul halaman, deskripsi | `index.html` (cari "Nama Anda"), data terstruktur JSON-LD di bagian `<head>` |
+| Nama, peran, judul halaman, deskripsi | `index.html` (cari "Nama Anda" dan "Bidang Anda"), data terstruktur JSON-LD di bagian `<head>` |
 | Foto profil | `Foto/portrait-640.webp`, `portrait-960.webp`, `portrait-960.jpg`. `portrait-cutout-960.webp` adalah foto tanpa latar untuk desktop (PNG/WebP transparan 960×1440) |
 | Pratinjau saat tautan dibagikan | `Aset/social-preview.jpg` (1200×630) |
 | Ikon tab | `Aset/favicon-transparent-32.png`, `Aset/apple-touch-icon-transparent.png` |
 | Logo klien | `Logo Klien/web/klien-1.webp` sampai `klien-4.webp` (2:1). Hapus bagian `client-logos` bila belum ada klien yang boleh disebut |
 | Angka ringkas, kredensial, hasil kerja | `index.html`, bagian hero dan `case-studies` (angka "N" adalah penanda; isi dengan angka yang bisa Anda buktikan) |
-| Riwayat pengalaman | `index.html`, bagian `experience-archive` (empat grup: kebijakan, konsultasi, pengajaran, kepemimpinan; hapus grup yang tidak relevan) |
+| Riwayat pengalaman | `index.html`, bagian `experience-archive` (empat grup: strategi, konsultasi, pengajaran, kepemimpinan; hapus grup yang tidak relevan) |
 | Layanan dan harga | `index.html`, bagian `features` dan `pricing`. Harga di sini hanya contoh |
 | Testimoni | `Aset/js/testimoni.js` (gunakan kutipan nyata dan minta izin pemberinya) |
-| Tautan LinkedIn, Tableau, Instagram | `index.html` (cari "username-anda") |
+| Tautan LinkedIn, Instagram, portofolio | `index.html` (cari "username-anda", "username_anda", dan "portofolio-anda") |
 | Kebijakan privasi | `index.html`, bagian `#privasi` |
 | Alamat situs (pratinjau tautan, sitemap) | Cari `domain-anda.com` di `index.html`, `sitemap.xml`, dan `robots.txt` |
 | Tujuan formulir | `URL-APPS-SCRIPT-ANDA` di `index.html` (lihat "Mengaktifkan formulir") |

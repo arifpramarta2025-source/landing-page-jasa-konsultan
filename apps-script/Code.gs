@@ -27,9 +27,9 @@ const PENGATURAN = {
 // GANTI bila layanan Anda berbeda: harus sama persis dengan nilai <option> "Jenis layanan" di index.html.
 const LAYANAN_SAH = [
   "Belum yakin — mohon rekomendasi",
-  "Konsultasi Statistika & Analisis Kebijakan",
-  "Workshop AI, Excel & Analisis Data",
-  "Privat & Mentoring",
+  "Konsultasi & Pendampingan Proyek",
+  "Workshop & Pelatihan",
+  "Mentoring Individu",
 ];
 
 // Harus sama persis dengan nilai <option> "Perkiraan tenggat" di index.html.

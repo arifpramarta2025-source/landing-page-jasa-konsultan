@@ -1,7 +1,7 @@
 // Data dan carousel "Ulasan & rekomendasi" (filter, autoplay, tampilan grid di desktop).
 (() => {
   // GANTI: isi dengan testimoni nyata (dengan izin pemberinya). Semua isi di bawah hanya contoh.
-  // category: "profesional" atau "privat". sourceUrl (opsional) menautkan sumber, mis. profil LinkedIn.
+  // category: "profesional" atau "mentoring". sourceUrl (opsional) menautkan sumber, mis. profil LinkedIn.
   const allTestimonials = [
     {
       quote: "Contoh testimoni: hasil kerjanya rapi, akurat, dan selalu tepat waktu. Ganti dengan kutipan nyata dari klien Anda.",
@@ -12,39 +12,39 @@
       roleLanguage: "en"
     },
     {
-      quote: "Contoh rekomendasi: mampu menjelaskan konsep statistika dengan bahasa yang mudah dipahami oleh tim kami yang bukan berlatar belakang data.",
+      quote: "Contoh rekomendasi: mampu menjelaskan persoalan teknis dengan bahasa yang mudah dipahami oleh tim kami dari berbagai latar belakang.",
       author: "Nama Rekan Contoh",
       role: "Kepala Bagian di Instansi Contoh",
-      source: "Rekomendasi profesional · Konsultasi statistika",
+      source: "Rekomendasi profesional · Konsultasi",
       category: "profesional"
     },
     {
-      quote: "Contoh testimoni workshop: materinya praktis, file latihannya lengkap, dan langsung bisa dipakai di pekerjaan sehari-hari.",
+      quote: "Contoh testimoni workshop: materinya praktis, bahan latihannya lengkap, dan langsung bisa dipakai di pekerjaan sehari-hari.",
       author: "Peserta Workshop Contoh",
       role: "Staf HR di Organisasi Contoh",
       source: "Testimoni workshop",
       category: "profesional"
     },
     {
-      quote: "Contoh ulasan privat: penjelasannya sabar dan runtut, sehingga konsep yang tadinya sulit menjadi mudah dipahami.",
-      author: "Murid Contoh",
-      role: "Mahasiswa Universitas Contoh",
-      source: "Ulasan privat",
-      category: "privat"
+      quote: "Contoh ulasan mentoring: penjelasannya sabar dan runtut, sehingga masalah yang tadinya rumit menjadi jelas langkahnya.",
+      author: "Peserta Mentoring Contoh A",
+      role: "Pemilik Usaha Contoh",
+      source: "Ulasan mentoring",
+      category: "mentoring"
     },
     {
-      quote: "Contoh ulasan privat lain: selalu siap dengan soal latihan dan tepat waktu. Nilai ujian saya naik setelah beberapa sesi.",
-      author: "Orang Tua Murid Contoh",
+      quote: "Contoh ulasan mentoring lain: selalu siap dan tepat waktu. Rencana kerja saya mulai berjalan setelah beberapa sesi.",
+      author: "Peserta Mentoring Contoh B",
       role: "",
-      source: "Ulasan privat",
-      category: "privat"
+      source: "Ulasan mentoring",
+      category: "mentoring"
     },
     {
-      quote: "Contoh rekomendasi mentoring: dibimbing dari dasar hingga bisa membaca hasil analisis sendiri, dijelaskan sesederhana mungkin.",
-      author: "Peserta Mentoring Contoh",
-      role: "Mahasiswi di Universitas Contoh",
+      quote: "Contoh rekomendasi mentoring: dibimbing dari dasar hingga bisa menjalankannya sendiri, dijelaskan sesederhana mungkin.",
+      author: "Peserta Mentoring Contoh C",
+      role: "Staf Muda di Perusahaan Contoh",
       source: "Rekomendasi",
-      category: "privat"
+      category: "mentoring"
     }
   ];
 

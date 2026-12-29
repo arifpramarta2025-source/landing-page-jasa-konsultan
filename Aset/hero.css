@@ -1,0 +1,121 @@
+/* hero.css — tata letak hero (dimuat setelah landing.css).
+   Breakpoint sama dengan landing.css: HP/tablet <=960px, desktop >=961px. */
+
+.hero .hero-lede-cluster {
+  display: block;
+  padding: 0;
+  overflow: visible;
+  background: none;
+  animation: none;
+}
+.hero::after {
+  display: none;
+}
+
+/* Balance columns across full available width, eliminating empty gutters. */
+@media (min-width: 961px) {
+  .hero {
+    grid-template-columns: minmax(0, 1.2fr) minmax(320px, 0.8fr);
+    column-gap: clamp(24px, 3.5vw, 42px);
+    row-gap: 20px;
+    align-items: start;
+  }
+  .hero > .hero-visual {
+    width: 100%;
+    max-width: 420px;
+    justify-self: end;
+  }
+}
+
+#hero-title {
+  max-width: 100%;
+  font-size: clamp(2.25rem, 4vw, 3.5rem);
+  line-height: 1.12;
+  letter-spacing: -0.04em;
+}
+#hero-title span {
+  font-size: inherit;
+}
+@media (max-width: 960px) {
+  #hero-title {
+    font-size: clamp(2rem, 8.5vw, 2.5rem);
+  }
+}
+
+/* Compact layouts only: keep the approved wide desktop composition intact. */
+@media (max-width: 1100px) {
+  .hero {
+    row-gap: 24px;
+    padding-block: 28px;
+  }
+  .hero-copy {
+    max-width: none;
+  }
+  .hero-lede br {
+    display: none;
+  }
+  .hero .hero-lede {
+    font-size: 1rem;
+    line-height: 1.6;
+  }
+  .hero-actions {
+    gap: 10px;
+    margin-top: 16px;
+  }
+  .hero-actions .button {
+    min-width: 0;
+    padding-inline: 16px;
+  }
+}
+@media (min-width: 961px) and (max-width: 1100px) {
+  .hero {
+    grid-template-columns: minmax(0, 1fr) clamp(260px, 29vw, 320px);
+    column-gap: 24px;
+    align-items: center;
+  }
+  .hero > .hero-visual {
+    width: 100%;
+    justify-self: stretch;
+  }
+  #hero-title {
+    font-size: clamp(2rem, 3.8vw, 2.6rem);
+  }
+  .portrait-frame {
+    height: clamp(300px, 35vw, 360px);
+  }
+  .portrait-caption {
+    gap: 8px;
+    padding-inline: 2px;
+  }
+  .portrait-caption::after {
+    display: none;
+  }
+  .portrait-tag {
+    font-size: 0.65rem;
+    letter-spacing: 0.035em;
+  }
+}
+@media (max-width: 799px) {
+  .hero {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  #hero-title {
+    font-size: clamp(2rem, 5.6vw, 2.6rem);
+  }
+  .hero > .hero-visual {
+    width: min(100%, 340px);
+    justify-self: center;
+  }
+  .service-hierarchy {
+    margin-top: 0;
+  }
+}
+@media (max-width: 960px) {
+  .hero {
+    padding-top: 22px;
+    gap: 20px;
+  }
+  .portrait-frame {
+    height: clamp(225px, 62vw, 260px);
+  }
+}
