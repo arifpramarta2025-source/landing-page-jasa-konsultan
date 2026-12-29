@@ -1,0 +1,13 @@
+# CV dan dokumen pribadi tidak boleh ikut ter-commit.
+/bahan/
+*.pdf
+*.doc
+*.docx
+*.odt
+*.rtf
+[Cc][Vv]*.*
+[Rr]esume*.*
+
+# Lain-lain
+.DS_Store
+__pycache__/

@@ -15,6 +15,24 @@ Semua isi di sini adalah **contoh** ("Nama Anda", "Bidang Anda", "Logo Klien", a
 - Kebijakan keamanan konten (CSP) dan pelindung agar halaman tidak dibingkai situs lain.
 - Dua tampilan: HP/tablet (sampai 960px) dan desktop (961px ke atas).
 
+## Isi dengan bantuan AI
+
+Anda tidak perlu mengedit kode sendiri. Template ini membawa panduan untuk asisten AI: ia akan meminta CV atau resume Anda, bertanya tentang bidang, layanan, harga, dan hasil kerja, lalu mengisi halamannya setelah Anda setuju.
+
+1. Unduh repo ini (**Code > Download ZIP** lalu ekstrak, atau `git clone`).
+2. Buka foldernya di Claude Code, Codex, Cursor, atau asisten sejenis.
+3. Ketik `halo`. Di Claude Code bisa juga `/mulai`. Bila asistennya tidak langsung bertanya, kirim:
+
+   ```
+   Baca AGENTS.md, lalu wawancarai saya untuk mengisi landing page ini.
+   ```
+
+Yang sebaiknya disiapkan: CV atau resume, dua atau tiga hasil kerja, foto profil, dan testimoni yang sudah diizinkan pemberinya. Yang belum ada bisa dilewati; bagiannya dihapus dari halaman.
+
+**Jaga data pribadi Anda.** Lampirkan CV di percakapan atau simpan di luar folder ini, supaya tidak ikut terbit bersama situs. Isi CV akan dibaca oleh layanan AI yang Anda pakai, jadi hapus dulu NIK, alamat rumah, dan data lain yang tidak perlu.
+
+Untuk memeriksa apa saja yang belum terisi, jalankan `python3 alat/periksa.py`.
+
 ## Mulai cepat
 
 ```bash
@@ -116,6 +134,8 @@ Aset/*.css, *.js      hero, logo klien, kursor hero
 Aset/fonts/           font Plus Jakarta Sans (dihosting sendiri)
 apps-script/          penerima formulir (Code.gs) dan panduan pemasangannya
 sitemap.xml, robots.txt
+AGENTS.md, CLAUDE.md   panduan wawancara untuk asisten AI (.claude/ berisi perintah /mulai)
+alat/periksa.py       memeriksa penanda contoh yang belum diganti
 Foto/, Logo Klien/    gambar contoh
 ```
 

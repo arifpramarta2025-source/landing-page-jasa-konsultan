@@ -49,6 +49,7 @@
   ];
 
   const carousel = document.querySelector("#testimoni");
+  if (!carousel) return; // bagian testimoni dihapus dari halaman
   const stage = document.querySelector("#testimonial-stage");
   const quote = document.querySelector("#testimonial-quote");
   const author = document.querySelector("#testimonial-author");
