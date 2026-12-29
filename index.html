@@ -1,0 +1,1120 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Kebijakan keamanan konten (CSP): browser hanya memuat berkas dari situs ini, dan formulir hanya boleh terhubung
+       ke Google Apps Script. GANTI bila Anda menambah layanan lain, misalnya:
+       - skrip dari domain lain (statistik pengunjung, widget): tambahkan https://domainnya ke script-src,
+         dan ke connect-src bila skrip itu mengirim data;
+       - gambar dari domain lain: tambahkan ke img-src;
+       - Google Fonts: tambahkan https://fonts.googleapis.com ke style-src dan https://fonts.gstatic.com ke font-src;
+       - video atau peta tertanam: tambahkan frame-src https://domainnya.
+       Domain yang tidak terdaftar diblokir; pesannya hanya tampil di Console browser. Skrip yang ditulis langsung
+       di HTML juga diblokir, jadi taruh di berkas .js. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://script.google.com https://script.googleusercontent.com; form-action 'self'; base-uri 'self'; object-src 'none'">
+  <meta name="description" content="Jasa konsultan statistika dan olah data, analisis kebijakan, workshop AI &amp; Excel, serta privat statistika bersama Nama Anda">
+  <meta name="theme-color" content="#10253f">
+  <meta name="robots" content="index,follow">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <!-- GANTI: ganti https://domain-anda.com dengan alamat situs Anda (di sini, og:url, og:image, twitter:image, sitemap.xml, robots.txt).
+       Gambar pratinjau harus berupa URL lengkap; path relatif sering tidak tampil di WhatsApp/LinkedIn. -->
+  <link rel="canonical" href="https://domain-anda.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://domain-anda.com/">
+  <meta property="og:locale" content="id_ID">
+  <meta property="og:site_name" content="Nama Anda">
+  <meta property="og:title" content="Jasa Konsultan Statistika &amp; Olah Data — Nama Anda">
+  <meta property="og:description" content="Mengubah data kompleks menjadi analisis, insight, rekomendasi, dan keterampilan yang dapat digunakan.">
+  
+  <meta property="og:image" content="https://domain-anda.com/Aset/social-preview.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Nama Anda — Konsultasi, Workshop, Privat &amp; Mentoring">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Jasa Konsultan Statistika &amp; Olah Data — Nama Anda">
+  <meta name="twitter:description" content="Mengubah data kompleks menjadi analisis, insight, rekomendasi, dan keterampilan yang dapat digunakan.">
+  
+  <meta name="twitter:image" content="https://domain-anda.com/Aset/social-preview.jpg">
+  <meta name="twitter:image:alt" content="Nama Anda — Konsultasi, Workshop, Privat &amp; Mentoring">
+  <title>Jasa Konsultan Statistika &amp; Olah Data — Nama Anda</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="Aset/favicon-transparent-32.png">
+  <link rel="apple-touch-icon" href="Aset/apple-touch-icon-transparent.png">
+
+  
+  
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Bagaimana jika saya belum tahu layanan yang paling sesuai?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Pilih \"Belum yakin\" pada formulir dan ceritakan konteks serta target Anda. Kebutuhan tersebut akan dipetakan terlebih dahulu sebelum jenis dukungan dan ruang lingkup ditentukan."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Apakah saya perlu mengirim data sensitif sejak awal?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Tidak. Pada tahap awal, cukup jelaskan konteks dan bentuk kebutuhan secara umum. Penggunaan data atau dokumen kerja dibahas setelah ruang lingkup dan kebutuhan kerahasiaannya jelas. Bila diperlukan, saya bersedia menandatangani perjanjian kerahasiaan (non-disclosure agreement/NDA) sebelum data dibagikan."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Apakah layanan tersedia secara daring dan tatap muka?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Diskusi serta pelaksanaan dapat dilakukan secara daring. Workshop, privat, atau kebutuhan tertentu juga dapat dilakukan secara tatap muka berdasarkan lokasi, jadwal, dan kesepakatan."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Apakah mentoring mencakup pengerjaan skripsi, tesis, atau tugas?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Tidak. Pendampingan membantu memahami konsep, metodologi, pengolahan, interpretasi, dan proses belajar, tetapi tidak menggantikan pekerjaan akademik peserta."
+        }
+      }
+    ]
+  }
+  </script>
+
+  <!-- GANTI: data terstruktur untuk mesin pencari (nama, profil, harga). -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": "#nama-anda",
+        "name": "Nama Anda",
+        "jobTitle": "Applied Statistics Consultant & Policy Analyst",
+        "sameAs": [
+          "https://www.linkedin.com/in/username-anda",
+          "https://www.instagram.com/username_anda/"
+        ],
+        "knowsAbout": [
+          "Statistika terapan",
+          "Ilmu data (data science)",
+          "Analisis kebijakan",
+          "Analisis data",
+          "Pemrograman R dan Python",
+          "Microsoft Excel",
+          "Mentoring statistika dan matematika"
+        ]
+      },
+      {
+        "@type": "ProfessionalService",
+        "@id": "#layanan-profesional",
+        "name": "Layanan Nama Anda",
+        "provider": { "@id": "#nama-anda" },
+        "areaServed": "Indonesia",
+        "priceRange": "Rp100.000–Rp1.500.000+",
+        "serviceType": [
+          "Konsultasi Statistika dan Analisis Kebijakan",
+          "Workshop AI, Excel dan Analisis Data",
+          "Privat dan Mentoring"
+        ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Harga awal layanan",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": { "@type": "Service", "name": "Konsultasi Statistika dan Analisis Kebijakan", "description": "Proyek kecil sekitar 3–4 hari kerja. Biaya akhir menyesuaikan kompleksitas, kesiapan data, hasil, dan tenggat." },
+              "priceSpecification": { "@type": "PriceSpecification", "minPrice": 1500000, "priceCurrency": "IDR", "unitText": "proyek" }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": { "@type": "Service", "name": "Workshop AI, Excel dan Analisis Data", "description": "Sesi sekitar 2 jam dengan materi PDF, file latihan, praktik, tanya jawab, dan sertifikat." },
+              "priceSpecification": { "@type": "PriceSpecification", "minPrice": 500000, "priceCurrency": "IDR", "unitText": "sesi" }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": { "@type": "Service", "name": "Privat dan Mentoring" },
+              "priceSpecification": { "@type": "UnitPriceSpecification", "price": 100000, "priceCurrency": "IDR", "unitText": "jam" }
+            }
+          ]
+        }
+      }
+    ]
+  }
+  </script>
+
+  <!-- Mencegah situs lain menampilkan halaman ini di dalam bingkai (iframe). -->
+  <script src="Aset/js/anti-bingkai.js?v=1"></script>
+  <link rel="preload" href="Aset/fonts/plus-jakarta-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="Aset/landing.css?v=3">
+  <link rel="stylesheet" href="Aset/hero-data-scene.css?v=1">
+  <script src="Aset/hero-data-scene.js" defer></script>
+  <script src="Aset/hero-ring.js?v=1" defer></script>
+  <link rel="stylesheet" href="Aset/client-logos.css?v=1">
+  <script src="Aset/client-logos.js" defer></script>
+  <noscript>
+    <style>
+      .feature-tabs {
+        display: none;
+      }
+
+      .feature-panel {
+        display: block !important;
+      }
+      .testimonial-filters, .testimonial-meta, .testimonial-navigation, .nav-toggle { display: none !important; }
+      @media (max-width: 1080px) {
+        .site-header { position: relative; flex-wrap: wrap; padding-bottom: 12px; }
+        .mobile-nav[hidden] { display: grid !important; position: static; flex-basis: 100%; grid-template-columns: repeat(2, minmax(0, 1fr)); box-shadow: none; }
+      }
+    </style>
+  </noscript>
+</head>
+
+<body class="hero-desk">
+  <a class="skip-link" href="#hero-title">Lewati ke konten utama</a>
+
+  <div class="page-shell">
+    <header class="site-header" aria-label="Header situs">
+      <a class="brand" href="#hero-title" aria-label="Nama Anda — kembali ke hero">
+        <span class="brand-copy">
+          <strong>Nama Anda</strong>
+          <span><i class="term-en" lang="en">Applied Statistics Consultant &amp; Policy Analyst</i></span>
+        </span>
+      </a>
+
+      <nav class="header-nav" aria-label="Navigasi utama">
+        <a href="#pengalaman">Pengalaman</a>
+        <a href="#layanan">Layanan</a>
+        <a href="#testimoni">Testimoni</a>
+        <a href="#harga">Harga</a>
+        <a href="#faq">FAQ</a>
+        <a href="https://www.linkedin.com/in/username-anda" target="_blank" rel="noreferrer">LinkedIn <span aria-hidden="true">↗</span><span class="sr-only"> (membuka tab baru)</span></a>
+        <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Buka navigasi">
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+        </button>
+        <a class="header-cta" href="#contact-form" data-select-service="Belum yakin — mohon rekomendasi">Diskusikan Kebutuhan</a>
+      </nav>
+
+      <nav class="mobile-nav" id="mobile-nav" aria-label="Navigasi seluler" hidden>
+        <div class="mobile-nav-scroller">
+          <div class="mobile-nav-inner">
+            <span class="mobile-nav-eyebrow">Navigasi Utama</span>
+            <ul class="mobile-nav-list" role="list">
+              <li style="--nav-index: 1;"><a href="#pengalaman"><span class="mobile-nav-num">01</span><span class="mobile-nav-text">Pengalaman</span></a></li>
+              <li style="--nav-index: 2;"><a href="#layanan"><span class="mobile-nav-num">02</span><span class="mobile-nav-text">Layanan</span></a></li>
+              <li style="--nav-index: 3;"><a href="#testimoni"><span class="mobile-nav-num">03</span><span class="mobile-nav-text">Testimoni</span></a></li>
+              <li style="--nav-index: 4;"><a href="#harga"><span class="mobile-nav-num">04</span><span class="mobile-nav-text">Harga</span></a></li>
+              <li style="--nav-index: 5;"><a href="#faq"><span class="mobile-nav-num">05</span><span class="mobile-nav-text">FAQ</span></a></li>
+              <li style="--nav-index: 6;"><a href="https://www.linkedin.com/in/username-anda" target="_blank" rel="noreferrer"><span class="mobile-nav-num">06</span><span class="mobile-nav-text">LinkedIn <span aria-hidden="true">↗</span></span><span class="sr-only"> (membuka tab baru)</span></a></li>
+            </ul>
+            <div class="mobile-nav-action" style="--nav-index: 7;">
+              <a class="mobile-nav-contact" href="#contact-form" data-select-service="Belum yakin — mohon rekomendasi">Diskusikan Kebutuhan</a>
+            </div>
+            <div class="mobile-nav-meta" style="--nav-index: 8;">
+              <p class="mobile-nav-meta-role">Applied Statistics Consultant &amp; Policy Analyst</p>
+              <!-- GANTI: email Anda. Alamatnya dirakit oleh formulir-kontak.js agar tidak tersaji polos bagi bot. -->
+              <a class="mobile-nav-meta-email" href="#contact-form" data-mail-user="email-anda" data-mail-domain="contoh.com">Kirim lewat formulir</a>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main id="konten-utama">
+      <!-- GANTI: judul, angka ringkas, kredensial, dan foto di bagian hero. -->
+      <section class="hero" aria-labelledby="hero-title">
+<div class="hero-copy">
+          <h1 id="hero-title" tabindex="-1">
+            Olah data, ambil keputusan,
+            <span>dan kuasai keterampilan analisis.</span>
+          </h1>
+
+          <div class="hero-lede-cluster">
+            <p class="hero-lede">
+              <strong>Saya membantu organisasi mengolah data dan menerjemahkan<br> hasil menjadi dasar keputusan.</strong>
+            </p>
+          </div>
+
+          <div class="hero-actions" aria-label="Tindakan utama">
+            <a class="button button-primary" href="#contact-form" data-select-service="Belum yakin — mohon rekomendasi">
+              Diskusikan Kebutuhan
+            </a>
+            <a class="button button-secondary" href="#layanan">
+              Pilih Layanan
+            </a>
+          </div>
+
+          <dl class="hd-stats hd-only" aria-label="Ringkasan angka">
+            <div><dt>dari NN ulasan</dt><dd>N,N<span class="hd-star" aria-hidden="true">★</span></dd></div>
+            <div><dt>konsultan statistika</dt><dd>N+<small>tahun</small></dd></div>
+            <div><dt>proyek analitis</dt><dd>N</dd></div>
+            <div><dt>sesi mengajar</dt><dd>N+</dd></div>
+          </dl>
+
+          <figure class="regression-inline" aria-describedby="regression-note">
+            <p class="regression-lede">Kembangkan keterampilan tim dan individu melalui <i class="term-en" lang="en">workshop</i>&nbsp;AI,<br> Excel, analisis data, serta <i class="term-en" lang="en">mentoring</i>.</p>
+            <svg class="regression-plot" viewBox="0 60 790 290" preserveAspectRatio="none" role="img" aria-label="Ilustrasi hubungan nonlinier: titik data, kurva regresi, dan confidence interval 95 persen">
+            
+            <path class="regression-band" d="M40.000,300.038 L51.667,300.130 L63.333,300.136 L75.000,300.055 L86.667,299.887 L98.333,299.630 L110.000,299.284 L121.667,298.848 L133.333,298.320 L145.000,297.701 L156.667,296.988 L168.333,296.181 L180.000,295.279 L191.667,294.284 L203.333,293.194 L215.000,292.010 L226.667,290.734 L238.333,289.368 L250.000,287.912 L261.667,286.370 L273.333,284.745 L285.000,283.040 L296.667,281.257 L308.333,279.400 L320.000,277.471 L331.667,275.474 L343.333,273.411 L355.000,271.284 L366.667,269.097 L378.333,266.849 L390.000,264.544 L401.667,262.183 L413.333,259.766 L425.000,257.296 L436.667,254.773 L448.333,252.197 L460.000,249.569 L471.667,246.891 L483.333,244.161 L495.000,241.380 L506.667,238.549 L518.333,235.667 L530.000,232.734 L541.667,229.749 L553.333,226.713 L565.000,223.624 L576.667,220.483 L588.333,217.287 L600.000,214.037 L611.667,210.730 L623.333,207.365 L635.000,203.941 L646.667,200.456 L658.333,196.907 L670.000,193.292 L681.667,189.608 L693.333,185.854 L705.000,182.025 L716.667,178.118 L728.333,174.131 L740.000,170.061 L740.000,182.401 L728.333,186.365 L716.667,190.295 L705.000,194.186 L693.333,198.037 L681.667,201.844 L670.000,205.604 L658.333,209.315 L646.667,212.973 L635.000,216.577 L623.333,220.124 L611.667,223.612 L600.000,227.040 L588.333,230.405 L576.667,233.708 L565.000,236.947 L553.333,240.120 L541.667,243.228 L530.000,246.269 L518.333,249.243 L506.667,252.150 L495.000,254.990 L483.333,257.762 L471.667,260.467 L460.000,263.104 L448.333,265.675 L436.667,268.180 L425.000,270.618 L413.333,272.992 L401.667,275.301 L390.000,277.547 L378.333,279.732 L366.667,281.855 L355.000,283.921 L343.333,285.929 L331.667,287.882 L320.000,289.784 L308.333,291.636 L296.667,293.440 L285.000,295.202 L273.333,296.922 L261.667,298.604 L250.000,300.252 L238.333,301.868 L226.667,303.454 L215.000,305.013 L203.333,306.547 L191.667,308.055 L180.000,309.540 L168.333,311.001 L156.667,312.438 L145.000,313.851 L133.333,315.239 L121.667,316.601 L110.000,317.936 L98.333,319.244 L86.667,320.522 L75.000,321.771 L63.333,322.989 L51.667,324.175 L40.000,325.329 Z" />
+            <g class="regression-residuals" aria-hidden="true"><line x1="40.0" y1="315.0" x2="40.0" y2="312.7" /><line x1="75.0" y1="326.6" x2="75.0" y2="310.9" /><line x1="110.0" y1="298.7" x2="110.0" y2="308.6" /><line x1="145.0" y1="294.2" x2="145.0" y2="305.8" /><line x1="180.0" y1="312.0" x2="180.0" y2="302.4" /><line x1="215.0" y1="292.6" x2="215.0" y2="298.5" /><line x1="250.0" y1="277.4" x2="250.0" y2="294.1" /><line x1="285.0" y1="299.1" x2="285.0" y2="289.1" /><line x1="320.0" y1="293.4" x2="320.0" y2="283.6" /><line x1="355.0" y1="266.3" x2="355.0" y2="277.6" /><line x1="390.0" y1="275.9" x2="390.0" y2="271.0" /><line x1="425.0" y1="277.6" x2="425.0" y2="264.0" /><line x1="460.0" y1="243.3" x2="460.0" y2="256.3" /><line x1="495.0" y1="238.2" x2="495.0" y2="248.2" /><line x1="530.0" y1="250.9" x2="530.0" y2="239.5" /><line x1="565.0" y1="225.4" x2="565.0" y2="230.3" /><line x1="600.0" y1="209.1" x2="600.0" y2="220.5" /><line x1="635.0" y1="225.7" x2="635.0" y2="210.3" /><line x1="670.0" y1="209.5" x2="670.0" y2="199.4" /><line x1="705.0" y1="177.1" x2="705.0" y2="188.1" /><line x1="740.0" y1="182.4" x2="740.0" y2="176.2" /></g>
+            <path class="regression-line" data-model='[312.68368517570457,-39.12878369984537,-179.73761917879528]' d="M40 312.684 Q390 297.634 740 176.231" />
+            <g><ellipse class="regression-dot" cx="40.000" cy="315.000" rx="4" ry="4" />
+              <ellipse class="regression-dot" cx="75.000" cy="326.604" rx="4" ry="4" />
+              <ellipse class="regression-dot" cx="110.000" cy="298.674" rx="4" ry="4" />
+              <ellipse class="regression-dot" cx="145.000" cy="294.183" rx="4" ry="4" />
+              <ellipse class="regression-dot" cx="180.000" cy="311.975" rx="4" ry="4" />
+              <ellipse class="regression-dot" cx="215.000" cy="292.584" rx="4" ry="4" />
+              <ellipse class="regression-dot" cx="250.000" cy="277.409" rx="4" ry="4" />
+              <ellipse class="regression-dot" cx="285.000" cy="299.122" rx="4" ry="4" />
+              <ellipse class="regression-dot" cx="320.000" cy="293.375" rx="4" ry="4" />
+              <ellipse class="regression-dot" cx="355.000" cy="266.329" rx="4" ry="4" />
+              <ellipse class="regression-dot" cx="390.000" cy="275.938" rx="4" ry="4" />
+              <ellipse class="regression-dot" cx="425.000" cy="277.650" rx="4" ry="4" />
+              <ellipse class="regression-dot" cx="460.000" cy="243.325" rx="4" ry="4" />
+              <ellipse class="regression-dot" cx="495.000" cy="238.169" rx="4" ry="4" />
+              <ellipse class="regression-dot" cx="530.000" cy="250.914" rx="4" ry="4" />
+              <ellipse class="regression-dot" cx="565.000" cy="225.394" rx="4" ry="4" />
+              <ellipse class="regression-dot" cx="600.000" cy="209.122" rx="4" ry="4" />
+              <ellipse class="regression-dot" cx="635.000" cy="225.681" rx="4" ry="4" />
+              <ellipse class="regression-dot" cx="670.000" cy="209.531" rx="4" ry="4" />
+              <ellipse class="regression-dot" cx="705.000" cy="177.079" rx="4" ry="4" />
+              <ellipse class="regression-dot" cx="740.000" cy="182.383" rx="4" ry="4" />
+              
+              
+              
+              
+              
+              </g>
+          <defs><clipPath id="regression-spot-clip"><rect class="regression-spot-window" x="450" y="0" width="90" height="400" /></clipPath></defs>
+            <g class="regression-spotlight" aria-hidden="true">
+              <path class="regression-band-focus" d="M40.000,300.038 L51.667,300.130 L63.333,300.136 L75.000,300.055 L86.667,299.887 L98.333,299.630 L110.000,299.284 L121.667,298.848 L133.333,298.320 L145.000,297.701 L156.667,296.988 L168.333,296.181 L180.000,295.279 L191.667,294.284 L203.333,293.194 L215.000,292.010 L226.667,290.734 L238.333,289.368 L250.000,287.912 L261.667,286.370 L273.333,284.745 L285.000,283.040 L296.667,281.257 L308.333,279.400 L320.000,277.471 L331.667,275.474 L343.333,273.411 L355.000,271.284 L366.667,269.097 L378.333,266.849 L390.000,264.544 L401.667,262.183 L413.333,259.766 L425.000,257.296 L436.667,254.773 L448.333,252.197 L460.000,249.569 L471.667,246.891 L483.333,244.161 L495.000,241.380 L506.667,238.549 L518.333,235.667 L530.000,232.734 L541.667,229.749 L553.333,226.713 L565.000,223.624 L576.667,220.483 L588.333,217.287 L600.000,214.037 L611.667,210.730 L623.333,207.365 L635.000,203.941 L646.667,200.456 L658.333,196.907 L670.000,193.292 L681.667,189.608 L693.333,185.854 L705.000,182.025 L716.667,178.118 L728.333,174.131 L740.000,170.061 L740.000,182.401 L728.333,186.365 L716.667,190.295 L705.000,194.186 L693.333,198.037 L681.667,201.844 L670.000,205.604 L658.333,209.315 L646.667,212.973 L635.000,216.577 L623.333,220.124 L611.667,223.612 L600.000,227.040 L588.333,230.405 L576.667,233.708 L565.000,236.947 L553.333,240.120 L541.667,243.228 L530.000,246.269 L518.333,249.243 L506.667,252.150 L495.000,254.990 L483.333,257.762 L471.667,260.467 L460.000,263.104 L448.333,265.675 L436.667,268.180 L425.000,270.618 L413.333,272.992 L401.667,275.301 L390.000,277.547 L378.333,279.732 L366.667,281.855 L355.000,283.921 L343.333,285.929 L331.667,287.882 L320.000,289.784 L308.333,291.636 L296.667,293.440 L285.000,295.202 L273.333,296.922 L261.667,298.604 L250.000,300.252 L238.333,301.868 L226.667,303.454 L215.000,305.013 L203.333,306.547 L191.667,308.055 L180.000,309.540 L168.333,311.001 L156.667,312.438 L145.000,313.851 L133.333,315.239 L121.667,316.601 L110.000,317.936 L98.333,319.244 L86.667,320.522 L75.000,321.771 L63.333,322.989 L51.667,324.175 L40.000,325.329 Z" clip-path="url(#regression-spot-clip)" />
+              <ellipse class="regression-fit-focus" cx="495" cy="200" rx="6" ry="6" />
+            </g>
+          </svg>
+            <figcaption id="regression-note">Regresi kuadratik · pita: selang kepercayaan 95% · garis putus: residual. <span>Data sintetis.</span></figcaption>
+          </figure>
+        </div>
+
+        <div class="hero-visual">
+          <aside class="portrait-card" aria-label="Foto profil Nama Anda">
+            <div class="portrait-frame">
+              <picture>
+                <source media="(min-width: 961px)" type="image/webp" srcset="Foto/portrait-cutout-960.webp">
+                <source
+                  type="image/webp"
+                  srcset="Foto/portrait-640.webp 640w, Foto/portrait-960.webp 960w"
+                  sizes="(max-width: 960px) min(100vw - 48px, 520px), 451px"
+                >
+                <img
+                  src="Foto/portrait-960.jpg"
+                  alt="Foto profil Nama Anda"
+                  width="960"
+                  height="1440"
+                  decoding="async"
+                  fetchpriority="high"
+                >
+              </picture>
+            </div>
+
+            <span class="hd-float hd-only"><span><b>Sertifikasi Anda</b>lembaga penerbit</span></span>
+            <span class="hd-float hd-name hd-only"><span><b>Nama Anda</b></span></span>
+
+            <div class="portrait-caption">
+              <div class="portrait-caption-copy">
+                <strong>Nama Anda</strong>
+                <span><i class="term-en" lang="en">Applied Statistics Consultant &amp; Policy Analyst</i></span>
+              </div>
+            </div>
+          </aside>
+
+          <div class="hero-id" aria-label="Ringkasan profil">
+            <p class="hero-id-name">Nama Anda</p>
+            <p class="hero-id-role">Konsultan Statistika &amp; Analis Kebijakan</p>
+            <a class="hero-id-rating" href="#testimoni"><span aria-hidden="true">★</span> <strong>N,N</strong> <span class="hero-id-rating-note">(NN ulasan)</span></a>
+            <dl class="hero-id-stats">
+              <div><dt>Pengalaman</dt><dd>N+ tahun</dd></div>
+              <div><dt>Proyek analitis</dt><dd>N</dd></div>
+              <div><dt>Sesi mengajar</dt><dd>N+</dd></div>
+            </dl>
+          </div>
+
+          <ul class="hero-proof" aria-label="Kredensial">
+            <li>
+              <strong>Kualifikasi</strong>
+              <span><b>Sertifikasi</b> profesional Anda (tahun)</span>
+              <span class="proof-dup"><b>N+ tahun</b> sebagai konsultan statistika</span>
+              <span>Klien: <b>jenis klien Anda</b></span>
+              <span><b>Gelar</b> Program studi · Kampus</span>
+            </li>
+            <li class="proof-speaker">
+              <strong>Pembicara</strong>
+              <span><b>Webinar</b>: Penyelenggara A</span>
+              <span><b>Bootcamp</b>: Penyelenggara B</span>
+              <span><b>Kelas</b>: Penyelenggara C</span>
+            </li>
+          </ul>
+
+          <dl class="hm-cred" aria-label="Kualifikasi">
+            <div><dt>sertifikasi profesional</dt><dd>Sertifikat</dd></div>
+            <div class="hm-cred-wrap"><dt>sebagai klien</dt><dd>Instansi &amp; swasta</dd></div>
+            <div><dt>Program studi · Kampus</dt><dd>Gelar</dd></div>
+          </dl>
+        </div>
+
+        <nav class="service-hierarchy" aria-label="Pilih layanan untuk melihat detail">
+          <a class="service-item" href="#layanan" data-feature-tab="feature-tab-consulting">
+            <span class="ui-icon ui-icon-analysis" aria-hidden="true"></span>
+            <strong>Konsultasi Statistika &amp; Analisis Kebijakan</strong>
+          </a>
+          <a class="service-item" href="#layanan" data-feature-tab="feature-tab-workshop">
+            <span class="ui-icon ui-icon-workshop" aria-hidden="true"></span>
+            <strong><i class="term-en" lang="en">Workshop</i> Kecerdasan Buatan (AI), Excel &amp; Analisis Data</strong>
+          </a>
+          <a class="service-item" href="#layanan" data-feature-tab="feature-tab-mentoring">
+            <span class="ui-icon ui-icon-mentoring" aria-hidden="true"></span>
+            <strong>Privat &amp; <i class="term-en" lang="en">Mentoring</i></strong>
+          </a>
+        </nav>
+      </section>
+
+      <!-- GANTI: logo klien (Logo Klien/web/*.webp), hapus bagian ini bila belum ada klien yang boleh disebut. -->
+      <section class="client-logos" id="klien" aria-labelledby="client-logos-title">
+        <div class="client-logos-heading">
+          <h2 id="client-logos-title">Pengalaman sebagai konsultan</h2>
+        </div>
+        <ul class="client-logo-grid" aria-label="Daftar klien">
+          <li class="client-logo-item">
+            <img src="Logo%20Klien/web/klien-1.webp" alt="Logo klien 1" width="2000" height="1000" loading="lazy" decoding="async">
+          </li>
+          <li class="client-logo-item">
+            <img src="Logo%20Klien/web/klien-2.webp" alt="Logo klien 2" width="2000" height="1000" loading="lazy" decoding="async">
+          </li>
+          <li class="client-logo-item">
+            <img src="Logo%20Klien/web/klien-3.webp" alt="Logo klien 3" width="2000" height="1000" loading="lazy" decoding="async">
+          </li>
+          <li class="client-logo-item client-logo-item--bsg">
+            <img src="Logo%20Klien/web/klien-4.webp" alt="Logo klien 4" width="2000" height="1000" loading="lazy" decoding="async">
+          </li>
+        </ul>
+      </section>
+
+      <!-- GANTI: hasil kerja terpilih dan arsip pengalaman. -->
+      <section class="case-studies" id="pengalaman" aria-labelledby="case-studies-title">
+        <div class="case-studies-heading">
+          <div>
+            <h2 id="case-studies-title">Hasil kerja terpilih</h2>
+          </div>
+        </div>
+
+        <div class="case-grid">
+          <article class="case-card">
+            <h3>Memvalidasi<span class="sr-only"> 7.000 catatan peserta</span></h3>
+            <div class="case-card-header">
+              <div class="metric" aria-hidden="true"><strong data-counter-target="7000" data-counter-format="id">7.000</strong><span>catatan peserta</span></div>
+            </div>
+            <dl class="case-facts">
+              <div>
+                <dt class="sr-only">Kontribusi</dt>
+                <dd><span class="case-copy-desktop">Contoh proyek: validasi data peserta program pelatihan nasional dan pemeriksaan kualitas data sebelum analisis.</span><span class="case-copy-mobile">Contoh proyek: validasi data peserta program pelatihan nasional.</span></dd>
+              </div>
+              <div>
+                <dt>Hasil</dt>
+                <dd><span class="case-copy-desktop">Contoh hasil: anomali pada ribuan catatan teridentifikasi dan dikoreksi sebelum laporan akhir.</span><span class="case-copy-mobile">Contoh hasil: anomali pada ribuan catatan teridentifikasi dan dikoreksi.</span></dd>
+              </div>
+            </dl>
+          </article>
+
+          <article class="case-card">
+            <h3>Memodelkan dampak dari<span class="sr-only"> 50+ program daerah</span></h3>
+            <div class="case-card-header">
+              <div class="metric" aria-hidden="true"><strong data-counter-target="50" data-counter-suffix="+">50+</strong><span>program daerah</span></div>
+            </div>
+            <dl class="case-facts">
+              <div>
+                <dt class="sr-only">Kontribusi</dt>
+                <dd><span class="case-copy-desktop">Contoh proyek: kajian kebijakan yang menguraikan program daerah dan memodelkan dampaknya dengan data panel.</span><span class="case-copy-mobile">Contoh proyek: memodelkan dampak program daerah dengan data panel.</span></dd>
+              </div>
+              <div>
+                <dt>Hasil</dt>
+                <dd><span class="case-copy-desktop">Contoh hasil: temuan disampaikan kepada pemerintah daerah dan kementerian terkait.</span><span class="case-copy-mobile">Contoh hasil: temuan disampaikan kepada pemerintah daerah dan kementerian.</span></dd>
+              </div>
+            </dl>
+          </article>
+
+          <article class="case-card">
+            <h3>Menangani survei terhadap<span class="sr-only"> 1.000 responden</span></h3>
+            <div class="case-card-header">
+              <div class="metric" aria-hidden="true"><strong data-counter-target="1000" data-counter-format="id">1.000</strong><span>responden</span></div>
+            </div>
+            <dl class="case-facts">
+              <div>
+                <dt class="sr-only">Kontribusi</dt>
+                <dd><span class="case-copy-desktop">Contoh proyek: survei kepuasan pelanggan sebuah perusahaan daerah, menangani metodologi dan analisis data di beberapa cabang.</span><span class="case-copy-mobile">Contoh proyek: survei kepuasan pelanggan di beberapa cabang.</span></dd>
+              </div>
+              <div>
+                <dt>Hasil</dt>
+                <dd><span class="case-copy-desktop">Contoh hasil: indeks layanan dan prioritas perbaikan dipaparkan kepada direksi.</span><span class="case-copy-mobile">Contoh hasil: indeks layanan dan prioritas perbaikan dipaparkan kepada direksi.</span></dd>
+              </div>
+            </dl>
+          </article>
+        </div>
+
+        <div class="case-studies-actions">
+          <a class="case-studies-link" href="https://public.tableau.com/app/profile/username-anda" target="_blank" rel="noreferrer">Lihat portofolio Tableau <span aria-hidden="true">↗</span><span class="sr-only"> (membuka tab baru)</span></a>
+        </div>
+
+        <details class="experience-archive">
+          <summary>
+            <span class="ui-icon ui-icon-analysis experience-archive-icon" aria-hidden="true"></span>
+            <span class="experience-archive-copy">
+              <strong>Lihat pengalaman lengkap</strong>
+            </span>
+            <span class="experience-archive-action" aria-hidden="true"><span class="when-closed">Buka daftar</span><span class="when-open">Tutup daftar</span></span>
+          </summary>
+
+          <div class="experience-archive-content">
+            <div class="archive-search-toolbar">
+              <div class="archive-search-header">
+                <div class="archive-search-input-wrap">
+                  <svg class="project-search-icon" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="11" cy="11" r="8"></circle>
+                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                  </svg>
+                  <input type="search" id="archive-search-input" class="project-search-input" placeholder="Cari riwayat proyek (Survei, Kebijakan, Pelatihan)..." aria-label="Cari riwayat proyek di pengalaman lengkap" autocomplete="off" />
+                  <button type="button" id="archive-search-clear" class="project-search-clear" aria-label="Hapus kata kunci pencarian" hidden>&times;</button>
+                </div>
+                <div id="archive-search-status" class="archive-search-status" role="status" aria-live="polite"></div>
+              </div>
+              <div class="archive-filter-chips" role="group" aria-label="Filter cepat topik proyek">
+                <span class="project-filter-label">Filter:</span>
+                <button type="button" class="project-filter-btn is-active" data-keyword="">Semua</button>
+                <button type="button" class="project-filter-btn" data-keyword="Survei">Survei</button>
+                <button type="button" class="project-filter-btn" data-keyword="Kebijakan">Kebijakan</button>
+                <button type="button" class="project-filter-btn" data-keyword="Pelatihan">Pelatihan</button>
+                <button type="button" class="project-filter-btn" data-keyword="Validasi">Validasi</button>
+              </div>
+            </div>
+
+            <div id="archive-empty-state" class="archive-empty-state" hidden>
+              <div class="project-empty-icon" aria-hidden="true">🔍</div>
+              <h4>Tidak ada riwayat proyek yang cocok</h4>
+              <p>Tidak ditemukan proyek untuk kata kunci "<strong id="archive-empty-query"></strong>".</p>
+              <button type="button" class="project-reset-btn" id="archive-reset-btn">Tampilkan Semua Riwayat</button>
+            </div>
+
+            <section class="experience-group" aria-labelledby="experience-policy-title">
+              <div class="experience-group-heading">
+                <h3 id="experience-policy-title">Kebijakan &amp; perencanaan pembangunan</h3>
+                <span class="experience-group-count">2 peran</span>
+              </div>
+              <ol class="experience-timeline">
+                <li class="experience-entry">
+                  <p class="experience-period"><time datetime="2025-01">Jan 2025</time>–Sekarang</p>
+                  <article>
+                    <h4>Konsultan Analisis Kebijakan</h4>
+                    <p class="experience-organization">Kementerian Contoh · Unit Perencanaan Wilayah</p>
+                    <p class="experience-description">Menyusun analisis kebijakan dan memodelkan dampak program daerah dengan data panel, lalu mempresentasikan temuan kepada pimpinan.</p>
+                  </article>
+                </li>
+                <li class="experience-entry">
+                  <p class="experience-period"><time datetime="2024-01">Jan</time>–<time datetime="2024-12">Des 2024</time></p>
+                  <article>
+                    <h4>Tenaga Ahli Statistika</h4>
+                    <p class="experience-organization">Badan Contoh · Direktorat Pembangunan Daerah</p>
+                    <p class="experience-description">Melakukan analisis klaster dan evaluasi indikator pembangunan antarwilayah sebagai bahan perumusan kebijakan.</p>
+                  </article>
+                </li>
+              </ol>
+            </section>
+
+            <section class="experience-group" aria-labelledby="experience-consulting-title">
+              <div class="experience-group-heading">
+                <h3 id="experience-consulting-title">Konsultasi &amp; proyek analitis</h3>
+                <span class="experience-group-count">3 proyek</span>
+              </div>
+              <ol class="experience-timeline">
+                <li class="experience-entry">
+                  <p class="experience-period"><time datetime="2025-10">Okt</time>–<time datetime="2025-11">Nov 2025</time></p>
+                  <article>
+                    <h4>Statistisi · Survei Kepuasan Pelanggan PT Contoh</h4>
+                    <p class="experience-organization">PT Konsultan Contoh · PT Pelanggan Contoh</p>
+                    <p class="experience-description">Membersihkan, memvalidasi, dan mengolah 1.000 respons pelanggan, menghitung indeks kepuasan, lalu menyusun laporan dan rekomendasi perbaikan.</p>
+                  </article>
+                </li>
+                <li class="experience-entry">
+                  <p class="experience-period"><time datetime="2025-03">Mar</time>–<time datetime="2025-06">Jun 2025</time></p>
+                  <article>
+                    <h4>Analis Data · Validasi Data Program Pelatihan</h4>
+                    <p class="experience-organization">Lembaga Contoh</p>
+                    <p class="experience-description">Memeriksa kualitas dan memvalidasi data peserta program pelatihan, mengidentifikasi anomali, dan menyiapkan data bersih untuk analisis.</p>
+                  </article>
+                </li>
+                <li class="experience-entry">
+                  <p class="experience-period"><time datetime="2024-06">Jun</time>–<time datetime="2024-09">Sep 2024</time></p>
+                  <article>
+                    <h4>Konsultan Survei · Studi Kebijakan Daerah</h4>
+                    <p class="experience-organization">Dinas Contoh · Pemerintah Daerah Contoh</p>
+                    <p class="experience-description">Merancang kuesioner dan sampel survei, mengolah data lapangan, dan memaparkan temuan sebagai bahan kebijakan daerah.</p>
+                  </article>
+                </li>
+              </ol>
+            </section>
+
+            <section class="experience-group" aria-labelledby="experience-teaching-title">
+              <div class="experience-group-heading">
+                <h3 id="experience-teaching-title">Pengajaran, pelatihan &amp; fasilitasi</h3>
+              </div>
+              <ol class="experience-timeline">
+                <li class="experience-entry">
+                  <p class="experience-period"><time datetime="2022">2022</time>–Sekarang</p>
+                  <article>
+                    <h4>Pengajar Privat Statistika &amp; Matematika</h4>
+                    <p class="experience-organization">Platform Privat Contoh</p>
+                    <p class="experience-description">Mendampingi pelajar, mahasiswa, dan profesional memahami konsep statistika, pengolahan data, dan persiapan tes.</p>
+                  </article>
+                </li>
+                <li class="experience-entry">
+                  <p class="experience-period"><time datetime="2025-06">Jun 2025</time></p>
+                  <article>
+                    <h4>Pemateri Pelatihan Excel &amp; Analisis Data</h4>
+                    <p class="experience-organization">Komunitas Contoh</p>
+                    <p class="experience-description">Membawakan pelatihan Excel dan analisis data untuk 40 peserta, lengkap dengan materi dan file latihan.</p>
+                  </article>
+                </li>
+              </ol>
+            </section>
+
+            <!-- GANTI: peran kepemimpinan, organisasi, atau kegiatan sosial Anda. Hapus bagian ini bila tidak relevan. -->
+            <section class="experience-group" aria-labelledby="experience-leadership-title">
+              <div class="experience-group-heading">
+                <h3 id="experience-leadership-title">Kepemimpinan, dampak sosial &amp; fasilitasi</h3>
+              </div>
+              <ol class="experience-timeline">
+                <li class="experience-entry">
+                  <p class="experience-period"><time datetime="2020">2020</time>–Sekarang</p>
+                  <article>
+                    <h4>Pendiri &amp; Ketua</h4>
+                    <p class="experience-organization">Yayasan Contoh · Program Pendidikan Anak</p>
+                    <p class="experience-description">Memimpin tata kelola, kemitraan, dan program pendampingan belajar, termasuk memantau capaian program dengan data sederhana.</p>
+                  </article>
+                </li>
+                <li class="experience-entry">
+                  <p class="experience-period"><time datetime="2024-08">Agu 2024</time></p>
+                  <article>
+                    <h4>Fasilitator Diskusi Kelompok</h4>
+                    <p class="experience-organization">Program Kepemimpinan Contoh</p>
+                    <p class="experience-description">Memandu sesi diskusi dan seleksi peserta, lalu merangkum hasilnya untuk panitia.</p>
+                  </article>
+                </li>
+              </ol>
+            </section>
+            <button type="button" class="experience-archive-close" id="archive-close-btn">Tutup daftar <span aria-hidden="true">↑</span></button>
+          </div>
+        </details>
+      </section>
+
+      <section class="features" id="layanan" aria-labelledby="layanan-title">
+        <div class="features-heading scroll-fade-item">
+          <div>
+            <h2 id="layanan-title">Tiga cara bekerja sama</h2>
+          </div>
+        </div>
+
+        <div class="feature-explorer" id="pilihan-layanan">
+          <div class="feature-tabs" role="tablist" aria-label="Pilih jenis layanan" aria-orientation="vertical">
+            <button class="feature-tab scroll-fade-item scroll-fade-delay-1" id="feature-tab-consulting" type="button" role="tab" aria-selected="true" aria-controls="feature-panel-consulting" tabindex="0">
+              <span class="ui-icon ui-icon-analysis" aria-hidden="true"></span>
+              <strong>Konsultasi Statistika &amp; Analisis Kebijakan</strong>
+              <span class="feature-tab-summary">Untuk kebutuhan analisis dan keputusan organisasi.</span>
+            </button>
+            <button class="feature-tab scroll-fade-item scroll-fade-delay-2" id="feature-tab-workshop" type="button" role="tab" aria-selected="false" aria-controls="feature-panel-workshop" tabindex="-1">
+              <span class="ui-icon ui-icon-workshop" aria-hidden="true"></span>
+              <strong><i class="term-en" lang="en">Workshop</i> AI, Excel &amp; Analisis Data</strong>
+              <span class="feature-tab-summary">Untuk pengembangan keterampilan tim dan peserta kegiatan.</span>
+            </button>
+            <button class="feature-tab scroll-fade-item scroll-fade-delay-3" id="feature-tab-mentoring" type="button" role="tab" aria-selected="false" aria-controls="feature-panel-mentoring" tabindex="-1">
+              <span class="ui-icon ui-icon-mentoring" aria-hidden="true"></span>
+              <strong>Privat &amp; <i class="term-en" lang="en">Mentoring</i></strong>
+              <span class="feature-tab-summary">Untuk target belajar individual atau kelompok kecil.</span>
+            </button>
+          </div>
+
+          <div class="feature-panels scroll-fade-item scroll-fade-delay-2">
+            <div class="feature-panel" id="feature-panel-consulting" role="tabpanel" aria-labelledby="feature-tab-consulting">
+              <div class="feature-panel-top">
+                <span class="feature-audience">Cocok untuk instansi, organisasi, perusahaan konsultan, dan tim program/proyek</span>
+              </div>
+              <h3>Dari data dan metodologi menuju rekomendasi yang dapat digunakan.</h3>
+              <p class="feature-panel-lede">Dukungan analitis untuk menjawab pertanyaan kebijakan atau bisnis dengan data dan metode yang dapat dipertanggungjawabkan.</p>
+
+              <ul class="feature-key-points" aria-label="Contoh kebutuhan konsultasi">
+                <li>Memeriksa kualitas data dan memilih metode analisis.</li>
+                <li>Memahami hasil survei atau memodelkan dampak kebijakan.</li>
+                <li>Menyusun temuan sebagai bahan pembahasan dan keputusan.</li>
+              </ul>
+
+              <details class="feature-more">
+                <summary>Lihat cakupan analisis dan hasil yang dapat diterima</summary>
+                <div class="feature-more-content">
+
+              <div class="feature-detail-grid">
+                <div class="feature-detail-group">
+                  <h4>Ruang lingkup yang dapat dibantu</h4>
+                  <ul>
+                    <li><i class="term-en" lang="en">Data cleaning</i>, <i class="term-en" lang="en">validation</i>, dan <i class="term-en" lang="en">data quality assurance</i>.</li>
+                    <li><i class="term-en" lang="en">Methodological review</i> serta desain dan analisis survei.</li>
+                    <li><i class="term-en" lang="en">Forecasting</i>, <i class="term-en" lang="en">modelling</i>, indikator, analisis regional, dan <i class="term-en" lang="en">policy analytics</i>.</li>
+                    <li><i class="term-en" lang="en">Dashboard</i>, visualisasi, interpretasi, <i class="term-en" lang="en">analytical reporting</i>, dan rekomendasi.</li>
+                  </ul>
+                </div>
+                <div class="feature-detail-group">
+                  <h4>Hasil sesuai ruang lingkup</h4>
+                  <ul>
+                    <li>Kumpulan data bersih atau tervalidasi beserta kerangka analisis.</li>
+                    <li>Indikator, model, atau <i class="term-en" lang="en">forecasting</i> sesuai pertanyaan analitis.</li>
+                    <li><i class="term-en" lang="en">Dashboard</i>, visualisasi, dan laporan <i class="term-en" lang="en">insight</i> yang mudah dibaca.</li>
+                    <li>Rekomendasi serta sesi pembahasan untuk membantu serah terima hasil.</li>
+                  </ul>
+                </div>
+              </div>
+                </div>
+              </details>
+
+              <div class="feature-panel-footer">
+                <div class="feature-formats">
+                  <p>Format kerja</p>
+                  <div class="feature-format-tags" aria-label="Pilihan format konsultasi">
+                    <span>Berbasis proyek</span><span>Konsultasi strategis</span><span>Telaah metodologi</span><span>Pendampingan berkala</span>
+                  </div>
+                </div>
+                <a class="button button-primary" href="#contact-form" data-select-service="Konsultasi Statistika &amp; Analisis Kebijakan">Diskusikan Kebutuhan Konsultasi</a>
+              </div>
+            </div>
+
+            <div class="feature-panel" id="feature-panel-workshop" role="tabpanel" aria-labelledby="feature-tab-workshop">
+              <div class="feature-panel-top">
+                <span class="feature-audience">Cocok untuk tim HR/L&amp;D, institusi, komunitas, dan penyelenggara kegiatan</span>
+              </div>
+              <h3><i class="term-en" lang="en">Workshop</i> yang disusun sesuai tujuan dan kemampuan peserta.</h3>
+              <p class="feature-panel-lede">Pembelajaran AI, Excel, dan analisis data melalui contoh yang relevan dengan pekerjaan serta tingkat kemampuan peserta.</p>
+
+              <ul class="feature-key-points" aria-label="Hasil pembelajaran workshop">
+                <li>Memahami alur kerja penggunaan AI, Excel, atau analisis data.</li>
+                <li>Mencoba penerapan pada contoh kasus dalam sesi praktik.</li>
+                <li>Membaca dan menyampaikan temuan sesuai topik kegiatan.</li>
+              </ul>
+
+              <details class="feature-more">
+                <summary>Pelajari topik dan format <i class="term-en" lang="en">workshop</i></summary>
+                <div class="feature-more-content">
+
+              <div class="feature-detail-grid">
+                <div class="feature-detail-group">
+                  <h4>Topik prioritas</h4>
+                  <ul>
+                    <li>Excel untuk pekerjaan dan <i class="term-en" lang="en">AI-assisted Excel</i>.</li>
+                    <li>AI untuk produktivitas dan pengembangan karier.</li>
+                    <li><i class="term-en" lang="en">Responsible AI</i> dan <i class="term-en" lang="en">data literacy</i>.</li>
+                    <li>Analisis data serta <i class="term-en" lang="en">data storytelling</i>.</li>
+                  </ul>
+                </div>
+                <div class="feature-detail-group">
+                  <h4>Yang dapat disesuaikan</h4>
+                  <ul>
+                    <li>Tujuan kegiatan dan tingkat kemampuan peserta.</li>
+                    <li>Durasi serta kedalaman pembahasan.</li>
+                    <li>Contoh kasus atau data yang digunakan.</li>
+                    <li>Format daring/luring dan kebutuhan evaluasi.</li>
+                  </ul>
+                </div>
+              </div>
+                </div>
+              </details>
+
+              <div class="feature-panel-footer">
+                <div class="feature-formats">
+                  <p>Format kegiatan</p>
+                  <div class="feature-format-tags" aria-label="Pilihan format workshop">
+                    <span>Sesi pemaparan</span><span>Kelas singkat</span><span>Webinar</span><span><i class="term-en" lang="en">Workshop</i> praktik</span><span>Pelatihan intensif</span>
+                  </div>
+                </div>
+                <a class="button button-primary" href="#contact-form" data-select-service="Workshop AI, Excel &amp; Analisis Data">Diskusikan Kebutuhan <i class="term-en" lang="en">Workshop</i></a>
+              </div>
+            </div>
+
+            <div class="feature-panel" id="feature-panel-mentoring" role="tabpanel" aria-labelledby="feature-tab-mentoring">
+              <div class="feature-panel-top">
+                <span class="feature-audience">Cocok untuk pelajar, mahasiswa, profesional, serta peserta seleksi CPNS atau sekolah kedinasan</span>
+              </div>
+              <h3>Memahami konsep, menerapkan metode, lalu belajar lebih mandiri.</h3>
+              <p class="feature-panel-lede">Pendampingan untuk mengatasi kesulitan konsep, pengolahan data, atau persiapan tes, dengan pengalaman mengajar lebih dari N sesi.</p>
+
+              <ul class="feature-key-points" aria-label="Target belajar privat dan mentoring">
+                <li>Memahami konsep dan langkah penyelesaian soal.</li>
+                <li>Menerapkan metode serta membaca hasil analisis.</li>
+                <li>Membangun strategi belajar yang lebih mandiri.</li>
+              </ul>
+
+              <details class="feature-more">
+                <summary>Pelajari pendekatan dan jalur materi</summary>
+                <div class="feature-more-content">
+
+              <div class="feature-detail-grid">
+                <div class="feature-detail-group">
+                  <h4>Jalur materi</h4>
+                  <ul>
+                    <li>Statistika dasar, regresi, pengolahan data, serta pendampingan riset sarjana dan magister (S1/S2).</li>
+                    <li>Matematika tingkat Sekolah Menengah Pertama/Sekolah Menengah Atas (SMP/SMA) untuk Tes Kemampuan Akademik (TKA), Ujian Tulis Berbasis Komputer (UTBK), serta kurikulum nasional dan internasional.</li>
+                    <li>Psikotes dan Tes Intelegensia Umum (TIU) untuk seleksi Calon Pegawai Negeri Sipil (CPNS) atau sekolah kedinasan: penalaran logis, numerik, dan verbal.</li>
+                    <li>Persiapan Olimpiade Sains Nasional (OSN) Matematika dan kebutuhan khusus yang disesuaikan dengan target peserta.</li>
+                  </ul>
+                </div>
+                <div class="feature-detail-group">
+                  <h4>Pendekatan &amp; format</h4>
+                  <ul>
+                    <li>Sesi <i class="term-en" lang="en">1-on-1</i> atau kelompok kecil, daring maupun luring sesuai kesepakatan.</li>
+                    <li>Sesi tunggal atau paket belajar sesuai kebutuhan.</li>
+                    <li>Penjelasan interaktif, terstruktur, dan disesuaikan dengan gaya belajar peserta.</li>
+                    <li>Fokus pada pemahaman konsep, strategi pemecahan soal, dan penerapan pada konteks nyata.</li>
+                  </ul>
+                </div>
+              </div>
+                </div>
+              </details>
+
+              <p class="feature-ethics"><a href="#harga">Lihat tarif privat <span aria-hidden="true">↓</span></a></p>
+
+              <div class="feature-panel-footer">
+                <div class="feature-formats">
+                  <p>Format belajar</p>
+                  <div class="feature-format-tags" aria-label="Pilihan format privat dan mentoring">
+                    <span>Individual</span><span>Kelompok kecil</span><span>Daring atau luring</span>
+                  </div>
+                </div>
+                <a class="button button-primary" href="#contact-form" data-select-service="Privat &amp; Mentoring"><span>Diskusikan Privat &amp; <i class="term-en" lang="en">Mentoring</i></span></a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </section>
+
+      <!-- GANTI: isi testimoni ada di Aset/js/testimoni.js. -->
+      <section class="testimonials" id="testimoni" role="region" aria-labelledby="testimonial-title" aria-roledescription="carousel">
+        <div class="testimonial-intro">
+          <div class="testimonial-intro-copy">
+            <h2 class="testimonial-eyebrow" id="testimonial-title">Ulasan &amp; rekomendasi</h2>
+            <div class="testimonial-filters" role="group" aria-label="Filter testimoni">
+              <button type="button" data-testimonial-filter="semua" aria-pressed="true">Semua</button>
+              <button type="button" data-testimonial-filter="profesional" aria-pressed="false">Profesional &amp; Konsultasi</button>
+              <button type="button" data-testimonial-filter="privat" aria-pressed="false">Privat &amp; <i class="term-en" lang="en">Mentoring</i></button>
+            </div>
+          </div>
+          <div class="testimonial-meta">
+            <span class="testimonial-position" id="testimonial-position">01 dari 11</span>
+            <button class="testimonial-pause" id="testimonial-pause" type="button" aria-pressed="false" aria-label="Jeda pergantian testimoni">
+              <span aria-hidden="true">Ⅱ</span>
+              <span class="testimonial-pause-label">Jeda</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="testimonial-stage" id="testimonial-stage">
+          <span class="testimonial-number" id="testimonial-number" aria-hidden="true">01</span>
+
+          <div class="testimonial-rail" aria-hidden="true">
+            <span class="testimonial-rail-label">Testimoni</span>
+            <span class="testimonial-progress"><span id="testimonial-progress"></span></span>
+          </div>
+
+          <div class="testimonial-content">
+            <a class="testimonial-source" id="testimonial-source">Testimoni profesional · Kolaborasi proyek</a>
+            <blockquote class="testimonial-quote is-long" id="testimonial-quote" lang="id">
+              Contoh testimoni: hasil kerjanya rapi, akurat, dan selalu tepat waktu. Ganti dengan kutipan nyata dari klien Anda.
+            </blockquote>
+            <button class="testimonial-expand" id="testimonial-expand" type="button" aria-expanded="false" hidden>Baca selengkapnya</button>
+            <p class="sr-only" id="testimonial-status" aria-live="polite" aria-atomic="true"></p>
+
+            <div class="testimonial-footer">
+              <div class="testimonial-author">
+                <div>
+                  <strong id="testimonial-author">Nama Klien Contoh</strong>
+                  <span class="term-en" id="testimonial-role" lang="en">Research Manager, Contoh Corp</span>
+                </div>
+              </div>
+
+              <div class="testimonial-navigation">
+                <div class="testimonial-dots" id="testimonial-dots" role="group" aria-label="Pilih testimoni"></div>
+                <div class="testimonial-controls" aria-label="Navigasi testimoni">
+                  <button class="testimonial-control" id="testimonial-prev" type="button" aria-label="Testimoni sebelumnya">←</button>
+                  <button class="testimonial-control" id="testimonial-next" type="button" aria-label="Testimoni berikutnya">→</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-grid-wrap" id="testimonial-grid-wrap" hidden>
+          <ul class="testimonial-grid" id="testimonial-grid" aria-label="Testimoni yang sedang ditampilkan"></ul>
+          <div class="testimonial-grid-nav">
+            <div class="testimonial-dots" id="testimonial-grid-dots" role="group" aria-label="Pilih testimoni"></div>
+            <div class="testimonial-controls" aria-label="Navigasi testimoni">
+              <button class="testimonial-control" id="testimonial-grid-prev" type="button" aria-label="Geser ke testimoni sebelumnya">←</button>
+              <button class="testimonial-control" id="testimonial-grid-next" type="button" aria-label="Geser ke testimoni berikutnya">→</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- GANTI: tarif contoh. -->
+      <section class="pricing" id="harga" aria-labelledby="pricing-title">
+        <div class="pricing-heading">
+          <div class="pricing-title-row">
+            <span class="ui-icon ui-icon-price" aria-hidden="true"></span>
+            <div>
+              <h2 id="pricing-title">Harga &amp; penawaran layanan</h2>
+            </div>
+          </div>
+        </div>
+        <div class="pricing-grid pricing-grid--services">
+          <article class="pricing-scope">
+            <p class="pricing-service-label">Konsultasi</p>
+            <h3>Konsultasi Statistika &amp; Analisis Kebijakan</h3>
+            <p class="pricing-quote pricing-from"><span>Mulai dari</span> <strong>Rp1,5 juta</strong> <small>/ proyek</small></p>
+            <ul class="pricing-service-points">
+              <li>Harga awal untuk proyek kecil, sekitar 3–4 hari kerja, dengan data yang sudah terkumpul. Contoh: mengolah data survei kepuasan masyarakat.</li>
+              <li>Biaya akhir menyesuaikan kompleksitas analisis, kesiapan data, hasil yang dibutuhkan, dan tenggat.</li>
+              <li>Pendampingan berkala tersedia.</li>
+            </ul>
+            <a class="button button-primary" href="#contact-form" data-select-service="Konsultasi Statistika &amp; Analisis Kebijakan">Diskusikan Konsultasi</a>
+          </article>
+          <article class="pricing-scope">
+            <p class="pricing-service-label">Workshop</p>
+            <h3><i class="term-en" lang="en">Workshop</i> AI, Excel &amp; Analisis Data</h3>
+            <p class="pricing-quote pricing-from"><span>Mulai dari</span> <strong>Rp500 ribu</strong> <small>/ sesi (±2 jam)</small></p>
+            <p class="pricing-subhead">Fasilitas yang didapat:</p>
+            <ul class="pricing-service-points pricing-service-points--tight">
+              <li>Diskusi singkat sebelum acara untuk menyesuaikan materi dengan peserta.</li>
+              <li>Materi presentasi (PDF) untuk peserta.</li>
+              <li>File latihan dan contoh data untuk praktik.</li>
+              <li>Praktik langsung dan sesi tanya jawab.</li>
+              <li>Sertifikat pelatihan dari penyelenggara.</li>
+            </ul>
+            <p class="pricing-fineprint">Menyesuaikan durasi dan jumlah peserta. Belum termasuk transportasi, tempat, dan konsumsi.</p>
+            <a class="button button-primary" href="#contact-form" data-select-service="Workshop AI, Excel &amp; Analisis Data">Diskusikan Workshop</a>
+          </article>
+          <article class="pricing-card">
+            <span class="pricing-badge">Reservasi langsung</span>
+            <h3>Privat &amp; <i class="term-en" lang="en">Mentoring</i></h3>
+            <div class="pricing-amount" aria-label="Seratus ribu rupiah per jam">
+              <span>Rp</span>
+              <strong>100.000</strong>
+              <small>/ jam</small>
+            </div>
+            <p class="pricing-proof">
+              <span class="pricing-proof-stars" aria-hidden="true">★★★★★</span>
+              <span><strong>N,N</strong> dari NN ulasan · NN murid</span>
+            </p>
+            <ul class="pricing-list">
+              <li>Sesi pertama gratis (contoh; ubah sesuai kebijakan Anda).</li>
+              <li>Harga belum termasuk biaya perjalanan untuk pembelajaran luring.</li>
+            </ul>
+            <a class="button button-secondary" href="#contact-form" data-select-service="Privat &amp; Mentoring">
+              Reservasi Privat
+            </a>
+          </article>
+          <p class="pricing-note">Tarif di atas hanya contoh; sesuaikan dengan tarif Anda. Untuk kelompok kecil atau paket mentoring khusus, <a href="#contact-form" data-select-service="Privat &amp; Mentoring">diskusikan kebutuhan Anda</a>.</p>
+        </div>
+      </section>
+
+      <section class="faq" id="faq" aria-labelledby="faq-title">
+        <div class="faq-heading">
+          <div class="scroll-fade-item">
+            <h2 id="faq-title">Pertanyaan umum</h2>
+            <p class="faq-intro">Tentang pemilihan layanan, kerahasiaan data, dan batas pendampingan.</p>
+          </div>
+
+          <div class="faq-list">
+            <details class="faq-item scroll-fade-item scroll-fade-delay-1">
+              <summary>Bagaimana jika saya belum tahu layanan yang paling sesuai?</summary>
+              <p>Pilih “Belum yakin” pada formulir dan ceritakan konteks serta target Anda. Kebutuhan tersebut akan dipetakan terlebih dahulu sebelum jenis dukungan dan ruang lingkup ditentukan.</p>
+            </details>
+            <details class="faq-item scroll-fade-item scroll-fade-delay-2">
+              <summary>Apakah saya perlu mengirim data sensitif sejak awal?</summary>
+              <p>Tidak. Pada tahap awal, cukup jelaskan konteks dan bentuk kebutuhan secara umum. Penggunaan data atau dokumen kerja dibahas setelah ruang lingkup dan kebutuhan kerahasiaannya jelas. Bila diperlukan, saya bersedia menandatangani perjanjian kerahasiaan (<i class="term-en" lang="en">non-disclosure agreement</i>/NDA) sebelum data dibagikan.</p>
+            </details>
+            <details class="faq-item scroll-fade-item scroll-fade-delay-3">
+              <summary>Apakah layanan tersedia secara daring dan tatap muka?</summary>
+              <p>Diskusi serta pelaksanaan dapat dilakukan secara daring. <i class="term-en" lang="en">Workshop</i>, privat, atau kebutuhan tertentu juga dapat dilakukan secara tatap muka berdasarkan lokasi, jadwal, dan kesepakatan.</p>
+            </details>
+            <details class="faq-item scroll-fade-item scroll-fade-delay-4">
+              <summary>Apakah <i class="term-en" lang="en">mentoring</i> mencakup pengerjaan skripsi, tesis, atau tugas?</summary>
+              <p>Tidak. Pendampingan membantu memahami konsep, metodologi, pengolahan, interpretasi, dan proses belajar, tetapi tidak menggantikan pekerjaan akademik peserta.</p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section class="closing-cta" id="kontak" aria-labelledby="closing-cta-title">
+        <div class="closing-cta-copy">
+                    <h2 id="closing-cta-title">Mari petakan langkah berikutnya.</h2>
+
+          <ol class="cta-assurances" aria-label="Tiga langkah memulai kerja sama">
+            <li>
+              <span class="ui-icon ui-icon-mail" aria-hidden="true"></span>
+              <span><strong>1. Kirim kebutuhan</strong><br>Ceritakan konteks, target, dan perkiraan waktu melalui formulir.</span>
+            </li>
+            <li>
+              <span class="ui-icon ui-icon-clock" aria-hidden="true"></span>
+              <span><strong>2. Klarifikasi bersama</strong><br>Saya meninjau ringkasan dan menghubungi Anda untuk membahas kebutuhan.</span>
+            </li>
+            <li>
+              <span class="ui-icon ui-icon-shield" aria-hidden="true"></span>
+              <span><strong>3. Sepakati ruang lingkup dan biaya</strong><br>Pekerjaan dimulai setelah hasil yang dituju, jadwal, dan biaya disepakati.</span>
+            </li>
+          </ol>
+        </div>
+
+        
+        <!-- GANTI: ganti URL-APPS-SCRIPT-ANDA dengan URL /exec dari Apps Script Anda (lihat apps-script/PANDUAN.md). -->
+        <form class="contact-form" id="contact-form" action="#kontak" method="post" data-form-endpoint="URL-APPS-SCRIPT-ANDA" aria-labelledby="contact-form-title">
+          <div class="form-honeypot" aria-hidden="true">
+            <label for="contact-website">Jangan isi kolom ini</label>
+            <input id="contact-website" name="_honey" type="text" tabindex="-1" autocomplete="off">
+          </div>
+
+          <div class="contact-form-heading">
+            <h3 id="contact-form-title" tabindex="-1">Kirim ringkasan kebutuhan</h3>
+            <span>Kolom bertanda * wajib diisi.</span>
+          </div>
+
+          <div class="contact-form-grid">
+            <div class="form-field">
+              <label for="contact-name">Nama *</label>
+              <input id="contact-name" name="nama" type="text" autocomplete="name" required>
+            </div>
+            <div class="form-field">
+              <label for="contact-email">Email *</label>
+              <input id="contact-email" name="email" type="email" autocomplete="email" required>
+            </div>
+            <div class="form-field">
+              <label for="contact-whatsapp">Nomor WhatsApp</label>
+              <input id="contact-whatsapp" name="whatsapp" type="tel" inputmode="tel" autocomplete="tel" maxlength="24" placeholder="Contoh: 0812-3456-7890" aria-describedby="contact-whatsapp-hint">
+              <span class="form-hint" id="contact-whatsapp-hint">Opsional, agar dapat dihubungi lebih cepat.</span>
+            </div>
+            <div class="form-field">
+              <label for="contact-organization">Organisasi / institusi</label>
+              <input id="contact-organization" name="organisasi" type="text" autocomplete="organization">
+            </div>
+            <div class="form-field form-field-full">
+              <label for="contact-service">Jenis layanan *</label>
+              <select id="contact-service" name="layanan" required>
+                <option value="" selected disabled>Pilih layanan</option>
+                <option value="Belum yakin — mohon rekomendasi">Belum yakin — mohon rekomendasi</option>
+                <option value="Konsultasi Statistika &amp; Analisis Kebijakan">Konsultasi Statistika &amp; Analisis Kebijakan</option>
+                <option value="Workshop AI, Excel &amp; Analisis Data">Workshop AI, Excel &amp; Analisis Data</option>
+                <option value="Privat &amp; Mentoring">Privat &amp; Mentoring</option>
+              </select>
+            </div>
+            <!-- Pilihan ini harus sama persis dengan TENGGAT_SAH di apps-script/Code.gs. -->
+            <div class="form-field form-field-full">
+              <label for="contact-deadline">Perkiraan tenggat</label>
+              <select id="contact-deadline" name="tenggat">
+                <option value="" selected>Belum ditentukan</option>
+                <option value="Dalam 1 minggu">Dalam 1 minggu</option>
+                <option value="Dalam 1 bulan">Dalam 1 bulan</option>
+                <option value="1–3 bulan">1–3 bulan</option>
+                <option value="Fleksibel">Fleksibel</option>
+              </select>
+            </div>
+            <div class="form-field form-field-full">
+              <label for="contact-needs">Ceritakan kebutuhan Anda *</label>
+              <textarea id="contact-needs" name="kebutuhan" minlength="20" maxlength="900" placeholder="Contoh: Tim kami membutuhkan workshop Excel untuk 15 peserta bulan depan, dengan fokus pengolahan data survei." aria-describedby="contact-needs-hint" required></textarea>
+              <span class="form-hint form-hint-row" id="contact-needs-hint"><span>Minimal 20 karakter.</span><span class="form-count" id="contact-needs-count" hidden>0/900</span></span>
+            </div>
+          </div>
+
+          <label class="contact-consent" for="contact-consent">
+            <input id="contact-consent" name="persetujuan" type="checkbox" required>
+            <span id="contact-consent-copy">Saya setuju informasi di atas dikirim kepada pemilik situs dan digunakan untuk menindaklanjuti kebutuhan saya.</span>
+          </label>
+
+          <button class="button button-primary contact-submit" type="submit" disabled>
+            <span class="contact-submit-label">Kirim Ringkasan</span>
+          </button>
+          <!-- GANTI: tautan LinkedIn Anda. Catatan ini dihapus oleh formulir-kontak.js begitu formulir siap. -->
+          <p class="contact-form-loading" id="contact-form-loading">Formulir sedang disiapkan. Bila tombol Kirim tetap tidak aktif, muat ulang halaman atau hubungi saya lewat <a href="https://www.linkedin.com/in/username-anda" target="_blank" rel="noreferrer">LinkedIn</a>.</p>
+          <p class="contact-response-note">Biasanya dibalas dalam 1×24 jam kerja.</p>
+          <p class="contact-form-status" id="contact-form-status" role="status" aria-live="polite"></p>
+          <div class="local-delivery-actions" id="local-delivery-actions" role="group" aria-label="Pilihan pengiriman alternatif" hidden>
+            <a class="button button-primary" id="local-gmail-link" href="https://mail.google.com/" target="_blank" rel="noreferrer">
+              Buka Gmail
+            </a>
+            <a class="button button-secondary" id="local-mailto-link" href="#contact-form">
+              Aplikasi Email
+            </a>
+            <button class="button button-secondary" id="local-copy-button" type="button">Salin Ringkasan</button>
+          </div>
+        </form>
+      </section>
+    </main>
+
+    <div class="mobile-sticky-cta" id="mobile-sticky-cta" hidden>
+      <a class="button button-primary" href="#contact-form" data-select-service="Belum yakin — mohon rekomendasi">Diskusikan Kebutuhan</a>
+    </div>
+
+    <footer class="site-footer" aria-labelledby="footer-title">
+      <h2 id="footer-title" class="sr-only">Informasi situs</h2>
+
+      <div class="site-footer-top">
+        <!-- GANTI: nama, peran, dan email Anda. Email dirakit oleh formulir-kontak.js agar tidak tersaji polos bagi bot. -->
+        <div class="site-footer-identity">
+          <p class="site-footer-name">Nama Anda</p>
+          <p class="site-footer-role">Konsultan Statistika &amp; Analis Data</p>
+          <p class="site-footer-contact"><a href="#contact-form" data-mail-user="email-anda" data-mail-domain="contoh.com">Kirim lewat formulir</a></p>
+        </div>
+        <nav class="site-footer-nav" aria-label="Navigasi footer">
+          <a href="#pengalaman">Pengalaman</a>
+          <a href="#layanan">Layanan</a>
+          <a href="#testimoni">Testimoni</a>
+          <a href="#harga">Harga</a>
+          <a href="#faq">FAQ</a>
+          <a href="#contact-form">Diskusikan Kebutuhan</a>
+          <a href="https://www.linkedin.com/in/username-anda" target="_blank" rel="noreferrer">LinkedIn <span aria-hidden="true">↗</span><span class="sr-only"> (membuka tab baru)</span></a>
+          <a href="https://public.tableau.com/app/profile/username-anda" target="_blank" rel="noreferrer">Tableau <span aria-hidden="true">↗</span><span class="sr-only"> (membuka tab baru)</span></a>
+          <a href="https://www.instagram.com/username_anda/" target="_blank" rel="noreferrer" aria-label="Instagram @username_anda (membuka tab baru)">IG @username_anda <span aria-hidden="true">↗</span></a>
+        </nav>
+      </div>
+
+      <div class="site-footer-bottom">
+        <p class="site-footer-copyright">© 2026 Nama Anda</p>
+        <div class="site-footer-legal">
+          <a href="#privasi">Kebijakan Privasi</a>
+          <a href="#konten-utama">Kembali ke atas <span aria-hidden="true">↑</span></a>
+        </div>
+      </div>
+
+      <details class="faq-item" id="privasi" style="margin-top: 20px;">
+        <summary>Kebijakan Privasi singkat</summary>
+        <p>Data yang Anda kirim melalui formulir (nama, email, nomor WhatsApp bila diisi, organisasi, perkiraan tenggat, dan uraian kebutuhan), beserta asal kunjungan Anda (misalnya Instagram atau Google), dikirim melalui layanan Google (Apps Script) ke alamat email pemilik situs, tercatat di Google Sheets pribadi miliknya, dan digunakan semata-mata untuk menindaklanjuti kebutuhan Anda. Data tidak diperjualbelikan maupun dibagikan kepada pihak lain. Situs ini tidak memasang <i class="term-en" lang="en">cookie</i> pelacak. Bila Anda memasang statistik pengunjung, jelaskan di sini. Permintaan koreksi atau penghapusan data dapat diajukan melalui email dan akan diproses selambat-lambatnya 30 hari sejak diterima.</p>
+      </details>
+    </footer>
+  </div>
+
+  <script src="Aset/js/navigasi.js?v=3"></script>
+  <script src="Aset/js/angka-studi-kasus.js?v=1"></script>
+  <script src="Aset/js/arsip-pengalaman.js?v=2"></script>
+  <script src="Aset/js/animasi-gulir.js?v=1"></script>
+  <script src="Aset/js/testimoni.js?v=2"></script>
+  <script src="Aset/js/tab-layanan.js?v=1"></script>
+  <script src="Aset/js/formulir-kontak.js?v=3"></script>
+  <script src="Aset/js/cta-melayang-hp.js?v=1"></script>
+  <script src="Aset/js/tombol-menu-hp.js?v=1"></script>
+</body>
+</html>
