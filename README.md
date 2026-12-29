@@ -143,4 +143,4 @@ Buka `Aset/landing.css` dan baca daftar isi di bagian atas sebelum mengubah gaya
 
 ## Lisensi
 
-MIT untuk kode (lihat `LICENSE`). Font Plus Jakarta Sans memakai SIL Open Font License. Gambar contoh di repo ini dibuat sebagai penampung dan bebas diganti.
+MIT untuk kode (lihat `LICENSE`). Font Plus Jakarta Sans memakai SIL Open Font License 1.1 (lihat `Aset/fonts/OFL.txt`). Gambar contoh di repo ini dibuat sebagai penampung dan bebas diganti.
